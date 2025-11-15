@@ -1,0 +1,13 @@
+langchain-community
+fastapi
+uvicorn[standard]
+langchain>=0.0.400    # adapté à ta version de LangChain (vérifier)
+pypdf
+faiss-cpu             # ou faiss-gpu si GPU dispo
+openai                # si tu utilises OpenAI embeddings/LLM
+tiktoken
+python-multipart
+aiofiles
+requests
+transformers          # si tu veux Llama via HuggingFace
+sentence-transformers # alternative embeddings
